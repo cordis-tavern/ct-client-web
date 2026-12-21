@@ -1,0 +1,54 @@
+{
+  "name": "@cordis-tavern/ct-client-web",
+  "description": "Web boot kernel: static module table, Cordis loader, framework-free boot page, and UI-renderer handoff",
+  "version": "0.3.0-rc.4",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cordis-tavern/ct-client-web.git"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json",
+    "./injections": {
+      "types": "./lib/types/apply-injections.d.ts",
+      "default": "./lib/apply-injections.js"
+    }
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@cordis-tavern/ct-cordis-plugin-loader": "1.2.1",
+    "@cordis-tavern/ct-client-modules": "0.3.0-rc.4",
+    "@cordis-tavern/ct-package-manifest": "0.3.0-rc.4",
+    "@cordis-tavern/ct-client-store": "0.3.0-rc.4",
+    "@cordis-tavern/ct-cordis": "4.2.1",
+    "typescript": "^6.0.3",
+    "@cordis-tavern/ct-host-webserver": "0.3.0-rc.4",
+    "zod": "4.6.6"
+  },
+  "peerDependencies": {
+    "@cordis-tavern/ct-cordis": "4.2.1",
+    "@cordis-tavern/ct-cordis-plugin-loader": "1.2.1",
+    "@cordis-tavern/ct-client-store": "0.3.0-rc.4",
+    "zod": "4.6.6"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/**/*.css",
+    "lib/apply-injections.js",
+    "lib/types/**/*.d.ts",
+    "lib/types/**/*.d.ts.map",
+    "lib/**/*.js.map",
+    "src",
+    "ORIGIN.md"
+  ]
+}
